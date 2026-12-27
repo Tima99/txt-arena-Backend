@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node ./server/app.js"
+    "start": "node init && node ./server/app.js"
   },
   "keywords": [],
   "author": "",
